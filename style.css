@@ -1,0 +1,701 @@
+
+/* ==========================================
+   PSI PET! - FOLHA DE ESTILOS
+   Identidade visual: Pet Boutique
+   ========================================== */
+
+
+/* 1. CORES E CONFIGURAÇÕES GERAIS */
+
+:root {
+    --rosa-bebe: #FC8DAC;
+    --rosa-claro: #FCE0E7;
+    --rosa: #E94F87;
+    --rosa-escuro: #CC3972;
+    --vinho: #64152D;
+    --creme: #FFF4ED;
+    --pessego: #F5A16F;
+    --branco: #FFFFFF;
+    --texto: #65434F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-color: #FFFAF9;
+    color: var(--texto);
+    overflow-x: hidden;
+}
+
+
+/* 2. CABEÇALHO E MENU */
+
+header {
+    background: linear-gradient(135deg, #F58BAA, #F7A1B8);
+    padding: 10px 2%;
+    box-shadow: 0 4px 18px rgba(120, 35, 65, 0.10);
+    position: relative;
+    z-index: 1;
+}
+
+.navbar {
+    max-width: 1400px;
+    width: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.menu {
+    width: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    padding: 10px 15px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+}
+
+.menu a {
+    display: block;
+    padding: 12px 14px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: var(--vinho);
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #FFF4F7;
+    color: var(--rosa-escuro);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(100, 21, 45, 0.12);
+}
+
+.menu a:active {
+    transform: scale(0.94);
+}
+
+
+/* 3. PÁGINA INICIAL */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 85px 8%;
+    background-color: var(--rosa-bebe);
+    position: relative;
+    overflow: hidden;
+}
+
+.inicio-conteudo {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+.subtitulo {
+    display: inline-block;
+    background-color: var(--creme);
+    color: var(--vinho);
+    padding: 11px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.inicio h1 {
+    font-family: Georgia, serif;
+    font-size: 49px;
+    color: var(--vinho);
+    line-height: 1.15;
+    margin: 25px 0;
+    letter-spacing: -1px;
+}
+
+.inicio p {
+    color: #704452;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+    max-width: 540px;
+}
+
+.inicio-imagem {
+    flex: 1;
+    position: relative;
+    z-index: 1;
+}
+
+.inicio-imagem img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+    border: 7px solid var(--branco);
+    border-radius: 28px;
+    box-shadow: 8px 10px 0 var(--rosa);
+}
+
+
+/* 4. BOTÕES */
+
+.botao {
+    display: inline-block;
+    background-color: var(--vinho);
+    color: var(--branco);
+    padding: 16px 30px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 4px 5px 0 var(--rosa);
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--rosa-escuro);
+    transform: translateY(-4px);
+    box-shadow: 4px 8px 0 var(--rosa);
+}
+
+
+/* 5. SOBRE O PET SHOP */
+
+.sobre {
+    background-color: var(--creme);
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.sobre h2 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+    color: #704452;
+}
+
+
+/* 6. CARTÕES DE INFORMAÇÕES */
+
+.informacoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    padding: 70px 8%;
+    background-color: #FFFAF9;
+}
+
+.informacao-card {
+    background-color: var(--branco);
+    padding: 35px 25px;
+    border: 2px solid var(--rosa-claro);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(100, 21, 45, 0.07);
+    transition: 0.3s;
+}
+
+.informacao-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(100, 21, 45, 0.12);
+}
+
+.informacao-card h3 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.informacao-card p {
+    line-height: 1.8;
+    color: var(--texto);
+}
+
+
+/* 7. TÍTULOS DAS PÁGINAS */
+
+.titulo-servicos {
+    text-align: center;
+    padding: 65px 8% 45px;
+    background-color: var(--rosa-bebe);
+}
+
+.titulo-servicos h1 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin: 18px 0;
+}
+
+.titulo-servicos p {
+    color: #704452;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/* 8. LISTA DE SERVIÇOS */
+
+.lista-servicos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    padding: 50px 8% 75px;
+    background-color: #FFFAF9;
+    align-items: stretch;
+}
+
+
+/* 9. CARTÕES DOS SERVIÇOS */
+
+.servico-card {
+    background-color: var(--branco);
+    border: 2px solid var(--rosa-claro);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(100, 21, 45, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servico-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(100, 21, 45, 0.13);
+}
+
+.servico-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.servico-info {
+    padding: 25px;
+}
+
+.servico-info h2 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.servico-info p {
+    color: var(--texto);
+    line-height: 1.7;
+    min-height: 65px;
+    margin-bottom: 18px;
+}
+
+.preco {
+    display: inline-block;
+    color: var(--rosa-escuro);
+    background-color: #FFF0F4;
+    padding: 10px 15px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+
+/* 10. CHAMADA PARA AGENDAMENTO */
+
+.chamada-agendamento {
+    background-color: var(--rosa-bebe);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.chamada-agendamento h2 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.chamada-agendamento p {
+    color: #704452;
+    margin-bottom: 25px;
+}
+
+
+/* 11. PÁGINA DE AGENDAMENTO */
+
+.area-agendamento {
+    max-width: 750px;
+    margin: 30px auto 65px;
+    padding: 40px;
+    background-color: var(--branco);
+    border: 2px solid var(--rosa-claro);
+    border-radius: 22px;
+    box-shadow: 0 8px 25px rgba(100, 21, 45, 0.08);
+}
+
+.area-agendamento h2 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 30px 0 22px;
+}
+
+.area-agendamento h2:first-child {
+    margin-top: 0;
+}
+
+
+/* 12. CAMPOS DO FORMULÁRIO */
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 22px;
+}
+
+.campo label {
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: var(--vinho);
+}
+
+.campo input,
+.campo select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #F5D6DE;
+    border-radius: 12px;
+    background-color: #FFFAF9;
+    color: var(--texto);
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo select:focus {
+    border-color: var(--rosa);
+    box-shadow: 0 0 0 3px rgba(233, 79, 135, 0.12);
+}
+
+
+/* 13. MENSAGENS DE ERRO */
+
+.erro {
+    color: #D52F62;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+
+/* 14. VALOR TOTAL */
+
+.valor-total {
+    background-color: #FFF0F4;
+    border: 1px solid var(--rosa-claro);
+    padding: 25px;
+    border-radius: 17px;
+    text-align: center;
+    margin: 28px 0;
+}
+
+.valor-total p {
+    color: var(--vinho);
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.valor-total span {
+    color: var(--rosa-escuro);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* 15. BOTÃO DE ENVIO */
+
+.botao-enviar {
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+
+/* 16. MENSAGEM DE SUCESSO */
+
+#mensagemSucesso {
+    color: #39865A;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* 17. LISTA DE AGENDAMENTOS */
+
+.area-lista {
+    max-width: 750px;
+    margin: 0 auto 75px;
+    padding: 35px;
+    background-color: var(--creme);
+    border: 2px solid var(--rosa-claro);
+    border-radius: 22px;
+}
+
+.area-lista h2 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.area-lista > p {
+    margin-bottom: 20px;
+}
+
+.lista-vazia {
+    color: var(--texto);
+    padding: 15px;
+}
+
+
+/* 18. CARTÕES DE AGENDAMENTO */
+
+.agendamento-item {
+    background-color: var(--branco);
+    border: 2px solid var(--rosa-claro);
+    padding: 22px;
+    border-radius: 16px;
+    margin-bottom: 18px;
+}
+
+.agendamento-item h3 {
+    color: var(--vinho);
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.agendamento-item p {
+    line-height: 1.9;
+    color: var(--texto);
+}
+
+
+/* 19. BOTÃO REMOVER */
+
+.botao-remover {
+    background-color: var(--vinho);
+    color: var(--branco);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-remover:hover {
+    background-color: var(--rosa-escuro);
+}
+
+
+/* 20. PATINHAS ANIMADAS */
+
+.patinha {
+    position: fixed;
+    z-index: 9999;
+    font-size: 35px;
+    opacity: 0.7;
+    pointer-events: none;
+    animation: patinhaFlutuar 3s ease-in-out infinite;
+}
+
+@keyframes patinhaFlutuar {
+    0%, 100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(10deg);
+    }
+}
+
+
+/* 21. RODAPÉ */
+
+footer {
+    background-color: var(--vinho);
+    text-align: center;
+    padding: 30px;
+    color: var(--branco);
+    font-size: 14px;
+}
+
+
+/* 22. RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .informacoes,
+    .lista-servicos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px 6%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: space-around;
+    }
+
+    .menu a {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        padding: 55px 7%;
+        text-align: center;
+        gap: 35px;
+    }
+
+    .inicio h1 {
+        font-size: 36px;
+    }
+
+    .inicio p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .inicio-imagem img {
+        height: 300px;
+    }
+
+    .informacoes {
+        grid-template-columns: 1fr;
+    }
+
+    .lista-servicos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 30px 4% 55px;
+    }
+
+    .servico-card {
+        min-width: 0;
+    }
+
+    .servico-card img {
+        height: 110px;
+    }
+
+    .servico-info {
+        padding: 12px;
+    }
+
+    .servico-info h2 {
+        font-size: 17px;
+        margin-bottom: 8px;
+    }
+
+    .servico-info p {
+        font-size: 13px;
+        line-height: 1.5;
+        min-height: 0;
+        margin-bottom: 12px;
+    }
+
+    .preco {
+        font-size: 13px;
+        padding: 8px 9px;
+    }
+
+    .titulo-servicos {
+        padding: 50px 7% 35px;
+    }
+
+    .titulo-servicos h1 {
+        font-size: 32px;
+    }
+
+    .area-agendamento {
+        margin: 25px 7% 45px;
+        padding: 25px 18px;
+    }
+
+    .area-lista {
+        margin: 20px 7% 50px;
+        padding: 25px 18px;
+    }
+
+    .area-agendamento h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .logo img {
+        width: 85px;
+    }
+
+    .menu a {
+        font-size: 11px;
+        padding: 9px 8px;
+    }
+
+    .inicio h1 {
+        font-size: 31px;
+    }
+
+    .inicio-imagem img {
+        height: 240px;
+    }
+}

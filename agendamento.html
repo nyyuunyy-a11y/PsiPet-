@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="icon" type="image/png" href="imagens/logotipo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agendamento | Psi Pet!</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <img src="imagens/logotipo.png" alt="Logo Psi Pet">
+        </a>
+
+        <ul class="menu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="servicos.html">Serviços</a></li>
+                <li><a href="agendamento.html">Agendamento</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+
+        <section class="titulo-servicos">
+            <span class="subtitulo">ESTAMOS ESPERANDO POR VOCÊ!</span>
+
+            <h1>Agende um horário</h1>
+
+            <p>
+                Preencha os dados abaixo para agendar
+                um momento especial para seu pet.
+            </p>
+        </section>
+
+        <section class="area-agendamento">
+
+            <form id="formAgendamento" novalidate>
+
+                <h2>Informações do tutor</h2>
+
+                <div class="campo">
+                    <label for="nomeTutor">Nome do tutor</label>
+
+                    <input
+                        type="text"
+                        id="nomeTutor"
+                        placeholder="Digite seu nome"
+                    >
+
+                    <small class="erro" id="erroNomeTutor"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+
+                    <input
+                        type="tel"
+                        id="telefone"
+                        placeholder="(91) 99999-9999"
+                        maxlength="15"
+                    >
+
+                    <small class="erro" id="erroTelefone"></small>
+                </div>
+
+                <h2>Informações do pet</h2>
+
+                <div class="campo">
+                    <label for="nomePet">Nome do pet</label>
+
+                    <input
+                        type="text"
+                        id="nomePet"
+                        placeholder="Nome do seu animal"
+                    >
+
+                    <small class="erro" id="erroNomePet"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="porte">Porte do pet</label>
+
+                    <select id="porte">
+                        <option value="">Selecione o porte</option>
+                        <option value="pequeno">Pequeno</option>
+                        <option value="medio">Médio</option>
+                        <option value="grande">Grande</option>
+                    </select>
+
+                    <small class="erro" id="erroPorte"></small>
+                </div>
+
+                <h2>Escolha o serviço</h2>
+
+                <div class="campo">
+                    <label for="servico">Serviço desejado</label>
+
+                    <select id="servico">
+                        <option value="">Selecione um serviço</option>
+                        <option value="banho">Banho - R$ 40,00</option>
+                        <option value="tosa-higienica">Tosa higiênica - R$ 30,00</option>
+                        <option value="tosa-completa">Tosa completa - R$ 60,00</option>
+                        <option value="unhas">Corte de unhas - R$ 15,00</option>
+                        <option value="ouvidos">Limpeza de ouvidos - R$ 20,00</option>
+                        <option value="hidratacao">Hidratação - R$ 35,00</option>
+                    </select>
+
+                    <small class="erro" id="erroServico"></small>
+                </div>
+
+                <div class="valor-total">
+                    <p>Valor total do serviço:</p>
+                    <span id="valorTotal">R$ 0,00</span>
+                </div>
+
+                <h2>Escolha a data e o horário</h2>
+
+                <div class="campo">
+                    <label for="data">Data do agendamento</label>
+
+                    <input type="date" id="data">
+
+                    <small class="erro" id="erroData"></small>
+                </div>
+
+                <div class="campo">
+                    <label for="horario">Horário</label>
+
+                    <input type="time" id="horario">
+
+                    <small class="erro" id="erroHorario"></small>
+                </div>
+
+                <button type="submit" class="botao botao-enviar" style="background-color: rgb(238, 90, 146);">
+                    Confirmar agendamento
+                </button>
+
+                <p id="mensagemSucesso"></p>
+
+            </form>
+
+        </section>
+
+        <section class="area-lista" style="border-color: rgb(238, 90, 146); background-color: rgb(255, 209, 227);">
+
+            <h2>Agendamentos realizados</h2>
+
+            <p>Confira os horários solicitados:</p>
+
+            <div id="listaAgendamentos">
+                <p class="lista-vazia">
+                    Nenhum agendamento realizado ainda.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Psi Pet! - Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
